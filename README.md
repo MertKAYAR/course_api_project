@@ -62,5 +62,21 @@ Haftalık hedefimiz olan tek senaryo ("Yeni Kurs Oluşturma") şu adımlarla tam
     # npx cypress run
     ```
 ---
-Demo Videosu (YouTube):`[https://youtu.be/M6C5-Mj2LiY]`
-Tüm Kodlar (GitHub): https://www.linkedin.com/posts/mert-kayar-537363356_fullstack-bdd-tdd-activity-7391975091728769024-1rFI?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFivgTsBeuGiR2ABsNqlJzMWH4wKbr4Tcy4
+---
+
+## 🔗 Proje Sonuçları ve Canlı Kanıtlar
+
+Tüm geliştirme ve test sürecinin çıktıları aşağıdadır:
+
+### 📹 Demo Videosu ve Test Kanıtı (Adım 4 ve 5)
+Cypress testinin yemyeşil başarılı olduğunu gösteren uçtan uca demo videosu:
+
+* **YouTube Video Linki:** [https://youtu.be/M6C5-Mj2LiY](https://youtu.be/M6C5-Mj2LiY)
+
+### 🌐 Sosyal Paylaşım ve Kod Erişimi
+Proje detayları ve kod erişimi:
+
+* **LinkedIn Postu (Paylaşım):** [Mert Kayar'ın LinkedIn Postu](https://www.linkedin.com/posts/mert-kayar-537363356_fullstack-bdd-tdd-activity-7391975091728769024-1rFI?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFivgTsBeuGiR2ABsNqlJzMWH4wKbr4Tcy4)
+* **Proje Kodları (GitHub):** [Bu Deponun Adresi]
+
+---
