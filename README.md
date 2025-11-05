@@ -62,4 +62,5 @@ Haftalık hedefimiz olan tek senaryo ("Yeni Kurs Oluşturma") şu adımlarla tam
     # npx cypress run
     ```
 ---
-`[YOUTUBE_VİDEO_LİNKİ]`
+Demo Videosu (YouTube):`[https://youtu.be/M6C5-Mj2LiY]`
+Tüm Kodlar (GitHub): https://www.linkedin.com/posts/mert-kayar-537363356_fullstack-bdd-tdd-activity-7391975091728769024-1rFI?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFivgTsBeuGiR2ABsNqlJzMWH4wKbr4Tcy4
