@@ -22,10 +22,10 @@ Bu çalışma, Dr. Öğr. Üyesi **Nurettin Şenyer** ve Arş. Gör. **Ömer Dur
 
 Haftalık hedefimiz olan tek senaryo ("Yeni Kurs Oluşturma") şu adımlarla tamamlanmıştır:
 
-1.  **Kıpkırmızı (FAIL):** Senaryo (Gherkin) ve Cypress testi yazıldı. Henüz kod yazılmadığı için test **%100 FAIL** oldu. (Kanıt: [İlk FAIL Ekran Görüntüsü Linki])
+1.  **Kıpkırmızı (FAIL):** Senaryo (Gherkin) ve Cypress testi yazıldı. Henüz kod yazılmadığı için test **%100 FAIL** oldu.
 2.  **Geliştirme (TDD/Backend):** RoR'da API Endpoint'leri ve Postman testi (`POST 201 Created`) tamamlandı.
 3.  **Geliştirme (BDD/Frontend):** Next.js'de form oluşturuldu ve API entegrasyonu yapıldı.
-4.  **Yemyeşil (SUCCESS):** Uçtan uca Cypress testi tekrar çalıştırıldı ve **%100 SUCCESS** sonucu alındı. (Kanıt: [Yemyeşil SUCCESS Ekran Görüntüsü Linki])
+4.  **Yemyeşil (SUCCESS):** Uçtan uca Cypress testi tekrar çalıştırıldı ve **%100 SUCCESS** sonucu alındı.
 
 ---
 
@@ -35,7 +35,7 @@ Haftalık hedefimiz olan tek senaryo ("Yeni Kurs Oluşturma") şu adımlarla tam
 
 1.  **Depoyu Klonlayın:**
     ```bash
-    git clone [DEPO_ADRESİNİZ]
+    git clone https://github.com/MertKAYAR/course_api_project.git
     cd [DEPO_KLASÖRÜ]
     ```
 
@@ -77,6 +77,6 @@ Cypress testinin yemyeşil başarılı olduğunu gösteren uçtan uca demo video
 Proje detayları ve kod erişimi:
 
 * **LinkedIn Postu (Paylaşım):** [Mert Kayar'ın LinkedIn Postu](https://www.linkedin.com/posts/mert-kayar-537363356_fullstack-bdd-tdd-activity-7391975091728769024-1rFI?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFivgTsBeuGiR2ABsNqlJzMWH4wKbr4Tcy4)
-* **Proje Kodları (GitHub):** [Bu Deponun Adresi]
+* **Proje Kodları (GitHub):** [[Bu Deponun Adresi]](https://github.com/MertKAYAR/course_api_project.git)
 
 ---
